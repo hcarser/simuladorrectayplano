@@ -1,0 +1,12 @@
+ body {
+            font-family: 'Inter', sans-serif;
+        }
+        .canvas-container {
+            width: 100%;
+            max-width: 800px;
+            aspect-ratio: 16 / 10;
+        }
+        canvas {
+            touch-action: none;
+            cursor: crosshair;
+        }
